@@ -1,5 +1,7 @@
 # Measurement Converter
 
+**Live Demo:** [https://cornel102.github.io/unit-converter-app/](https://cornel102.github.io/unit-converter-app/)
+
 A lightweight web application built with HTML5, CSS3, and JavaScript to convert between common measurement units:
 
 - **Temperature:** Celsius (°C) to Fahrenheit (°F)
