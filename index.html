@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Measurement Converter</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <h1 class="brand-title">Measurement Converter</h1>
+      <nav class="nav-bar" aria-label="Converters">
+        <a class="nav-link" href="#temp-panel">Temperature</a>
+        <a class="nav-link" href="#mass-panel">Weight</a>
+        <a class="nav-link" href="#length-panel">Distance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="converter-grid">
+    <section class="converter-card card-temp" id="temp-panel" aria-labelledby="temp-heading">
+      <div class="card-media">
+        <img src="https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-CD0101EN-SkillsNetwork/labs/Theia%20Labs/02%20-%20HTML5%20Elements/images/thermo.png" alt="Thermometer graphic" width="140">
+        <p class="media-caption">Celsius to Fahrenheit</p>
+      </div>
+      <div class="card-body">
+        <h2 id="temp-heading">Temperature</h2>
+        <div class="field-group">
+          <label for="celsius-input">Celsius (°C)</label>
+          <input type="number" step="any" id="celsius-input" placeholder="Enter value in °C">
+        </div>
+        <div class="btn-row">
+          <button type="button" class="convert-btn" onclick="convertTemperature()">Convert to °F</button>
+          <button type="button" class="reset-btn" onclick="resetTemperature()">Reset</button>
+        </div>
+        <div class="field-group">
+          <label for="fahrenheit-output">Fahrenheit (°F)</label>
+          <input type="number" id="fahrenheit-output" readonly placeholder="Result in °F">
+        </div>
+        <aside class="formula-note">Formula: °F = (°C × 9/5) + 32</aside>
+      </div>
+    </section>
+
+    <section class="converter-card card-mass" id="mass-panel" aria-labelledby="mass-heading">
+      <div class="card-media">
+        <img src="https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-CD0101EN-SkillsNetwork/labs/Theia%20Labs/02%20-%20HTML5%20Elements/images/weight.png" alt="Scale graphic" width="140">
+        <p class="media-caption">Kilograms to Pounds</p>
+      </div>
+      <div class="card-body">
+        <h2 id="mass-heading">Weight</h2>
+        <div class="field-group">
+          <label for="kg-input">Kilograms (kg)</label>
+          <input type="number" step="any" id="kg-input" placeholder="Enter value in kg">
+        </div>
+        <div class="btn-row">
+          <button type="button" class="convert-btn" onclick="convertWeight()">Convert to lbs</button>
+          <button type="button" class="reset-btn" onclick="resetWeight()">Reset</button>
+        </div>
+        <div class="field-group">
+          <label for="lb-output">Pounds (lbs)</label>
+          <input type="number" id="lb-output" readonly placeholder="Result in lbs">
+        </div>
+        <aside class="formula-note">Formula: lbs = kg × 2.20462</aside>
+      </div>
+    </section>
+
+    <section class="converter-card card-length" id="length-panel" aria-labelledby="length-heading">
+      <div class="card-media">
+        <img src="https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-CD0101EN-SkillsNetwork/labs/Theia%20Labs/02%20-%20HTML5%20Elements/images/speedo.png" alt="Speedometer graphic" width="140">
+        <p class="media-caption">Kilometers to Miles</p>
+      </div>
+      <div class="card-body">
+        <h2 id="length-heading">Distance</h2>
+        <div class="field-group">
+          <label for="km-input">Kilometers (km)</label>
+          <input type="number" step="any" id="km-input" placeholder="Enter value in km">
+        </div>
+        <div class="btn-row">
+          <button type="button" class="convert-btn" onclick="convertDistance()">Convert to mi</button>
+          <button type="button" class="reset-btn" onclick="resetDistance()">Reset</button>
+        </div>
+        <div class="field-group">
+          <label for="mi-output">Miles (mi)</label>
+          <input type="number" id="mi-output" readonly placeholder="Result in mi">
+        </div>
+        <aside class="formula-note">Formula: mi = km × 0.621371</aside>
+      </div>
+    </section>
+  </main>
+
+  <a class="jump-top" href="#top" aria-label="Jump back to top">
+    <img src="https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-CD0101EN-SkillsNetwork/labs/Theia%20Labs/02%20-%20HTML5%20Elements/images/home.svg" alt="Top arrow">
+  </a>
+
+  <footer class="site-footer">
+    <p>Measurement Converter — Practice project by Cornelius Nkwocha.</p>
+  </footer>
+</body>
+</html>
